@@ -1,0 +1,4 @@
+Welcome to the MDPSolver wiki!
+
+A Markov Decision Process [MDP](en.wikipedia.org/wiki/Markov_decision_process) Solver. It accepts MDPs using a
+text file or directly using text input on the fly. Various algorithms that solve the problem in MDP space like Value Iteration, Strategy Improvement(Policy Iteration), Modified Policy iteration are available to solve the given MDP. In addition, the tool also provides algorithms like Simplex Algorithm, Primal Affine Scaling algorithm in the Linear programming to solve the input MDPs. The performance of various algorithms can be compared by comparing them  against each other as well.
